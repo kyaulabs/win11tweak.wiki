@@ -2,13 +2,13 @@
 * [Testing GPG](#testing-gpg)
 * [SSH w/ Forwarding](#ssh-w-forwarding)
 
-This is a collection of miscellaneous information I have collated in order to get my YubiKey working in Windows how I like it.[^1]
+This is a collection of miscellaneous information I have collated in order to get my YubiKey working in Windows how I like it.
 
-[^1]: This assumes [drduh's YubiKey Guide](https://github.com/drduh/YubiKey-Guide) was used in order to setup the YubiKey
+_This assumes [drduh's YubiKey Guide](https://github.com/drduh/YubiKey-Guide) was used in order to setup the YubiKey._
 
 # Importing Existing YubiKey
 
-With a fresh copy of Windows 11, upon inserting the YubiKey it will automatically work with SSH however GPG will require a bit of fiddling.[^2]
+With a fresh copy of Windows 11, upon inserting the YubiKey it will automatically work with SSH however GPG will require a bit of fiddling.
 
 Open an MSYS2 terminal window to begin.
 
@@ -55,8 +55,6 @@ Do you really want to set this key to ultimate trust? (y/N) y
 
 gpg> quit
 ```
-
-[^2]: This assumes [Windows 11 Tweaks](https://github.com/kyaulabs/win11tweak) was used in order to install Windows 11
 
 # Testing GPG
 
