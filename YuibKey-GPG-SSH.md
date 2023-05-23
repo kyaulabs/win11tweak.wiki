@@ -1,5 +1,3 @@
-# 🔱 YuibKey GPG/SSH
-
 * [Importing Existing YubiKey](#importing-existing-yubikey)
 * [Testing GPG](#testing-gpg)
 * [SSH w/ Forwarding](#ssh-w-forwarding)
@@ -8,7 +6,7 @@ This is a collection of miscellaneous information I have collated in order to ge
 
 [^1]: This assumes [drduh's YubiKey Guide](https://github.com/drduh/YubiKey-Guide) was used in order to setup the YubiKey
 
-## Importing Existing YubiKey
+# Importing Existing YubiKey
 
 With a fresh copy of Windows 11, upon inserting the YubiKey it will automatically work with SSH however GPG will require a bit of fiddling.[^2]
 
@@ -60,7 +58,7 @@ gpg> quit
 
 [^2]: This assumes [Windows 11 Tweaks](https://github.com/kyaulabs/win11tweak) was used in order to install Windows 11
 
-## Testing GPG
+# Testing GPG
 
 Once you have ultimately trusted your gpg key you can do a test encryption.
 
@@ -85,7 +83,7 @@ gpg-connect-agent "scd serialno" "learn --force" /bye
 
 Run the decryption command again to finally get a successful decryption.
 
-## SSH w/ Forwarding
+# SSH w/ Forwarding
 
 Check to make sure the ssh-agent is picking up the key from your YubiKey with the following:
 ```
